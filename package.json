@@ -1,0 +1,24 @@
+{
+  "name": "verify-statechart-behaviour",
+  "version": "0.1.0",
+  "description": "Statechart testing tool: XState + invariant checking + test adapters",
+  "module": "src/index.ts",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./wrapper": "./src/wrapper/invariant-checker.ts",
+    "./adapters/nixos": "./src/adapters/to-nixos-test.ts"
+  },
+  "scripts": {
+    "test": "bun VERIFY_TOOL_WORKS.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "xstate": "^5.26.0"
+  }
+}
